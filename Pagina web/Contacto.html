@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto - Panadería Llontop</title>
+    <link rel="stylesheet" href="estilo/estilo.css"> 
+</head>
+<body>
+    <header>
+        <h1>¿Cómo encontrarnos?</h1>
+        <nav>
+            <a href="index.html">Inicio</a> | <a href="productos.html">Productos</a> | <a href="contacto.html">Contacto</a> 
+        </nav>
+    </header>
+
+    <main>
+        <section class="contacto-info">
+            <div class="tarjeta-contacto">
+                <h3>🏠 Dirección</h3>
+                <p>442 Gral. Arenales, Chiclayo.</p>
+            </div>
+        </section>
+
+        <section class="seccion-pagos">
+            <h3>¿Cómo pagar en tienda?</h3>
+            <div class="contenedor-iconos">
+                <img src="imagen/yape.png" class="icono-pago" onclick="abrirPago('Yape')" alt="Yape">
+                <img src="imagen/efectivo.png" class="icono-pago" onclick="abrirPago('Efectivo')" alt="Efectivo">
+            </div>
+        </section>
+    </main>
+
+    <div id="miModalPago" class="modal-pago">
+        <div class="contenido-modal">
+            <span class="cerrar" onclick="cerrarPago()">&times;</span>
+            <h3 id="titulo-pago"></h3>
+            <img id="imagen-pago" src="" style="width:200px; display:none; margin: 10px auto;">
+            <p id="instruccion-pago"></p>
+        </div>
+    </div>
+
+    <script src="java.js"></script>
+</body>
+</html>
